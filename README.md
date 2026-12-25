@@ -1,6 +1,6 @@
 # Avinayak Choudhary
 
-**Senior Data Analyst and Power BI Developer** | Microsoft Certified (PL-300) | 9+ years in BI, sales analytics and health insurance
+**Senior Data Analyst and Power BI Developer** | Microsoft Certified (PL-300) | 9+ years in BI and analytics, 7+ in health insurance
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/avinayak-choudhary-0415141bb)
 [![Resume](https://img.shields.io/badge/Resume-PDF-444444?style=flat-square)](https://github.com/AVINAYAKC/AVINAYAKC/raw/main/Avinayak_Choudhary_CV.pdf)
@@ -23,14 +23,14 @@ These use synthetic data, so anyone can run them.
 | Area | Skills |
 |---|---|
 | **Power BI** | DAX, Power Query (M), star schema modelling, row-level security, performance tuning with DAX Studio |
-| **SQL and cloud** | SQL Server (T-SQL), AWS Athena, S3 |
-| **Automation** | Python (pandas), advanced Excel, VBA, Google Sheets |
-| **Domain** | Health insurance, sales funnels, target tracking, claims reporting |
+| **SQL and cloud** | SQL Server (T-SQL), PySpark (Spark SQL), AWS Athena, S3 |
+| **Automation** | Python (pandas), Power Automate, advanced Excel, VBA, Google Sheets |
+| **Domain** | Health insurance, field sales, sales funnels, target tracking |
 
 ## Experience
 
-- **Policybazaar**, Senior Data Analyst / Power BI Developer, Jan 2022 to present
-- **Raksha Health Insurance TPA**, Data Analyst / Power BI Developer, May 2019 to Jan 2022
+- **Policybazaar**, Team Leader - Analytics (Senior Data Analyst & Power BI Developer), Jan 2022 to present, Team Leader since April 2025
+- **Raksha Health Insurance TPA Pvt. Ltd.**, Data Analyst & Power BI Developer, May 2019 to Jan 2022
 - **Anjani Metals**, MIS Executive, Mar 2017 to May 2019
 
 Based in Gurugram. Open to senior data analyst and BI developer roles in Delhi NCR or remote.
